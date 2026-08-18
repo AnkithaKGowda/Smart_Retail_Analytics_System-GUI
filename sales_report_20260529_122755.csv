@@ -1,0 +1,10 @@
+id,product_name,category,store_name,price,quantity,sales_date,cost_price,stock,available_stock,inventory_cost
+1,Milk,Dairy,Dmart,46.0,10,2026-05-01,25.0,None,,
+2,Milk,Dairy,Reliance Fresh,50.0,8,2026-05-02,None,None,,
+3,Bread,Bakery,More,40.0,12,2026-05-03,,,,
+4,Rice,Grocery,Dmart,70.0,15,2026-05-04,,,,
+5,Sugar,Grocery,Reliance Fresh,45.0,20,2026-05-05,,,,
+6,Butter,Dairy,More,120.0,5,2026-05-06,50.0,None,,
+7,Biscuits,Snacks,Dmart,30.0,25,2026-05-07,None,None,,
+8,Juice,Beverages,Reliance Fresh ,90.0,7,2026-05-08,,,,
+9,Milk,Dairy,More,48.0,12,2026-05-29,30.0,50,38.0,30.0
